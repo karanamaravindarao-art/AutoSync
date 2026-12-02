@@ -1,0 +1,6 @@
+{
+  "name": "AutoSync Product Demo Showcase",
+  "description": "Cinematic SaaS product demonstration film and interactive 1080p showcase for AutoSync, the peer-to-peer RVITM student commute and UPI fare-splitting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
